@@ -1,0 +1,3 @@
+the graph for task 4 should be generateable by running the notebook
+
+best distance, mean, std deviation and worst distance will be printed out when running task 4
